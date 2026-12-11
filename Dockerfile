@@ -9,7 +9,7 @@ ARG PHOTOCRAFT_VERSION=0.24.6
 # Stage 1: offizielles Release-Zip laden, SHA-256 prüfen, entpacken
 # (läuft immer auf der Build-Plattform, damit Multi-Arch-Builds ohne Emulation laden)
 # ---------------------------------------------------------------------------
-FROM --platform=$BUILDPLATFORM alpine:3.24 AS fetch
+FROM --platform=$BUILDPLATFORM alpine:3.25 AS fetch
 
 ARG PHOTOCRAFT_VERSION
 
